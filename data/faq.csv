@@ -1,0 +1,8 @@
+intent,utterance,response
+claims,how to claim insurance,"You can start a claim by submitting documents via the Claims section in your customer portal."
+claims,claim insurance process,"Please log into your portal > Claims > Upload required documents. You’ll receive a ticket number."
+policy,policy details,"You can see policy number, coverage, and expiry under Dashboard > My Policies."
+renewal,renew policy,"You can renew online in the Dashboard > Renewals. Late fees may apply after expiry."
+network,hospital network,"Check in the Dashboard > Network Hospitals to find cashless facilities near you."
+premium,pay premium,"Use Dashboard > Payments. UPI/Net Banking/Cards are supported."
+support,contact support,"Call +91-XXXXXXXXXX or email support@example.com. Working hours: 9am–6pm IST."

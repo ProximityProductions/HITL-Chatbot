@@ -1,0 +1,7 @@
+gradio>=4.9.0,<6.0.0
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
+gTTS>=2.5.1,<2.6.0
+pandas>=2.2.0
+numpy>=1.26.0
+rapidfuzz>=3.9.6
